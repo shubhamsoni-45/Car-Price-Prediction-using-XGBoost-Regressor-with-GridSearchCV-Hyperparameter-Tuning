@@ -1,0 +1,2 @@
+# Car-Price-Prediction-using-XGBoost-Regressor-with-GridSearchCV-Hyperparameter-Tuning
+Developed an Machine Learning solution to predict used car selling prices from the CarDekho dataset by applying thorough data preprocessing handling missing values, removing duplicates. Performed Label Encoding on categorical features and implemented XGBoost Regressor with GridSearchCV for hyperparameter tuning to optimize model performance
